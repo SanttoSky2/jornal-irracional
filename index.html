@@ -3,156 +3,162 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jornal Irracional | paródia, boa noite, fato primeiro</title>
-<meta name="description" content="Alerta diário contra boatos: fato primeiro, fake carimbada FALSO, fonte clicável e compartilhar só do card corrigido.">
+<title>Jornal Irracional | Fato primeiro, boato carimbado</title>
+<meta name="description" content="Telejornal de paródia contra fake news: fato primeiro, boato carimbado FALSO, fonte clicável e compartilhamento só do card corrigido.">
 <style>
-  :root{--bg:#04122e;--card:#0a1f45;--line:#2a2a35;--txt:#f4f1ea;--mut:#b8b3a7;
-        --laranja:#ff7a1a;--roxo:#8b5cf6;--verde:#2ecc71;--vermelho:#e63946}
-  *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--txt);
-    font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.45}
-  header{padding:22px 18px 6px;max-width:720px;margin:auto}
-  h1{font-size:1.7rem;margin:0} h1 .l{color:var(--laranja)}
-  .sub{color:var(--mut);margin:6px 0 0}
-  .aviso{max-width:720px;margin:14px auto 0;padding:10px 14px;border:1px solid var(--roxo);
-    border-radius:12px;color:var(--mut);font-size:.9rem}
-  main{max-width:720px;margin:auto;padding:16px 18px 40px;display:grid;gap:18px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;
-    padding:18px;position:relative;overflow:hidden}
-  .card::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;
-    background:linear-gradient(90deg,var(--laranja),var(--roxo))}
-  .tag{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--laranja);font-weight:700}
-  .fato{font-size:1.25rem;font-weight:800;margin:8px 0}
-  .fato .ok{color:var(--verde)}
-  .boato{position:relative;background:#101016;border:1px dashed var(--line);
-    border-radius:12px;padding:12px 14px;color:var(--mut);font-size:.98rem}
-  .carimbo{display:inline-block;transform:rotate(-4deg);border:3px solid var(--vermelho);
-    color:var(--vermelho);font-weight:900;letter-spacing:.12em;padding:2px 10px;
-    border-radius:8px;margin-bottom:8px;background:rgba(230,57,70,.08)}
-  .porque{margin:12px 0 0;padding-left:20px} .porque li{margin:4px 0}
-  .fonte{margin-top:12px;font-size:.9rem;color:var(--mut)}
-  .fonte a{color:var(--laranja)}
-  .acoes{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
-  button{cursor:pointer;border-radius:999px;border:1px solid var(--line);
-    background:#1e1e28;color:var(--txt);padding:10px 16px;font-size:.95rem;font-weight:600}
-  button.principal{background:var(--laranja);color:#140a02;border-color:var(--laranja)}
-  button[aria-pressed="true"]{border-color:var(--roxo);color:#d6c2ff}
-  .pergunta{margin-top:14px;color:var(--mut);font-size:.92rem}
-  footer{max-width:720px;margin:auto;padding:0 18px 36px;color:var(--mut);font-size:.88rem}
+:root{--azul:#06245c;--azul2:#0a3d91;--preto:#111318;--laranja:#e85d04;--roxo:#6d28d9;--vermelho:#c1121f;--verde:#137547;--cinza:#5b6472;--linha:#d9dee7;--fundo:#f4f6fa}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--preto);background:#fff;line-height:1.45}
+a{color:var(--azul2);text-decoration:none}a:hover{text-decoration:underline}
+.topo{background:linear-gradient(90deg,#04122e,var(--azul) 55%,var(--azul2));color:#fff}
+.topo-in{max-width:1180px;margin:auto;padding:18px 20px 14px;display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.marca{font-size:.78rem;letter-spacing:.32em;text-transform:uppercase;color:#bcd6ff;font-weight:700}
+h1{margin:2px 0 0;font-size:2.6rem;line-height:1;letter-spacing:-.02em;font-weight:900}
+h1 span{color:#ffb703}
+.edicao{text-align:right;font-size:.9rem;color:#dbeafe}.edicao strong{display:block;color:#fff;font-size:1rem}
+.alerta{background:var(--vermelho);color:#fff;font-weight:700}
+.alerta-in{max-width:1180px;margin:auto;padding:8px 20px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.alerta b{background:#fff;color:var(--vermelho);padding:2px 8px;border-radius:3px;letter-spacing:.08em;font-size:.78rem}
+nav{border-bottom:1px solid var(--linha);background:#fff;position:sticky;top:0;z-index:5}
+.nav-in{max-width:1180px;margin:auto;padding:0 20px;display:flex;gap:26px;align-items:center;overflow-x:auto;white-space:nowrap}
+.nav-in a{color:var(--preto);font-weight:700;padding:13px 0;border-bottom:3px solid transparent}
+.nav-in a.ativo{color:var(--laranja);border-color:var(--laranja)}
+.nav-in input{margin-left:auto;border:1px solid var(--linha);border-radius:999px;padding:8px 14px;min-width:220px;font-size:.95rem}
+main{max-width:1180px;margin:auto;padding:28px 20px 48px}
+.hero{display:grid;grid-template-columns:1.9fr 1fr;gap:30px;border-bottom:2px solid var(--preto);padding-bottom:30px}
+.kicker{color:var(--laranja);font-weight:900;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem}
+.hero h2{font-size:2.7rem;line-height:1.05;margin:8px 0 12px;letter-spacing:-.02em}
+.hero p{font-size:1.12rem;color:#333a45;margin:0 0 16px}
+.hero img,.video img,.card img{width:100%;display:block;object-fit:cover;background:#dbe4f0}
+.hero img{aspect-ratio:16/8.2;border-radius:6px}
+.legenda{font-size:.82rem;color:var(--cinza);margin-top:7px}
+.manchetes h3{margin:0 0 6px;font-size:1rem;letter-spacing:.1em;text-transform:uppercase}
+.manchetes a{display:block;color:var(--preto);font-weight:800;font-size:1.12rem;line-height:1.25;padding:14px 0;border-top:1px solid var(--linha)}
+.manchetes a small{display:block;color:var(--laranja);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
+.video{margin:34px 0;background:#04122e;color:#fff;border-radius:8px;overflow:hidden;display:grid;grid-template-columns:1.7fr 1fr}
+.poster{position:relative;min-height:340px}.poster img{height:100%;aspect-ratio:16/9;opacity:.92}
+.play{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(180deg,transparent,rgba(4,18,46,.55))}
+.play span{width:78px;height:78px;border-radius:50%;background:rgba(255,255,255,.94);display:grid;place-items:center}
+.play i{width:0;height:0;border-left:24px solid var(--azul);border-top:15px solid transparent;border-bottom:15px solid transparent;margin-left:6px}
+.duracao{position:absolute;right:14px;bottom:14px;background:#000;color:#fff;padding:3px 8px;border-radius:4px;font-weight:700}
+.video-txt{padding:30px}.video-txt h2{font-size:1.9rem;line-height:1.12;margin:8px 0 12px}.video-txt p{color:#dbeafe}
+.tarja{background:#fff;color:var(--azul);border-left:8px solid var(--laranja);padding:11px 14px;font-weight:800;margin-top:20px}
+.secao{display:flex;justify-content:space-between;align-items:end;gap:16px;margin:8px 0 18px;flex-wrap:wrap}
+.secao h2{font-size:2rem;margin:0}.secao p{margin:0;color:var(--cinza);max-width:560px}
+.grade{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.card{border-top:3px solid var(--preto);background:#fff;display:flex;flex-direction:column}
+.card img{aspect-ratio:16/9;border-radius:5px}
+.card .tag{color:var(--laranja);font-weight:900;letter-spacing:.08em;text-transform:uppercase;font-size:.74rem;margin:13px 0 6px}
+.card h3{font-size:1.32rem;line-height:1.22;margin:0 0 10px}
+.fato-label{color:var(--verde);font-weight:900;letter-spacing:.06em}
+.boato{position:relative;background:var(--fundo);border:1px solid var(--linha);padding:14px;margin-top:auto;color:#3d4654}
+.carimbo{display:inline-block;transform:rotate(-3deg);border:3px solid var(--vermelho);color:var(--vermelho);font-weight:900;letter-spacing:.14em;padding:1px 9px;border-radius:4px;margin-bottom:8px;background:#fff}
+.porque{padding-left:18px;color:#3d4654}.porque li{margin:4px 0}
+.fonte{font-size:.9rem;color:var(--cinza)}.fonte a{font-weight:700}
+.acoes{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+button{cursor:pointer;border:1px solid var(--linha);background:#fff;border-radius:999px;padding:9px 14px;font-weight:700}
+button.principal{background:var(--azul);border-color:var(--azul);color:#fff}
+button[aria-pressed="true"]{border-color:var(--roxo);color:var(--roxo);background:#f3efff}
+.pergunta{font-size:.88rem;color:var(--cinza)}
+.regra{margin-top:38px;border-top:2px solid var(--preto);padding-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:28px;color:#333a45}
+footer{background:#04122e;color:#cbd8ee;margin-top:44px}
+.rodape{max-width:1180px;margin:auto;padding:28px 20px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.rodape strong{color:#fff}.pistas{height:5px;background:linear-gradient(90deg,#111 0 55%,var(--laranja) 55% 85%,var(--roxo) 85%)}
+@media(max-width:900px){.hero,.video,.regra{grid-template-columns:1fr}.grade{grid-template-columns:1fr 1fr}.hero h2{font-size:2.15rem}h1{font-size:2.1rem}.edicao{text-align:left}}
+@media(max-width:600px){.grade{grid-template-columns:1fr}.nav-in input{min-width:170px}.hero h2{font-size:1.85rem}.poster{min-height:220px}}
 </style>
 </head>
 <body>
-<header>
-  <nav style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
-    <strong style="letter-spacing:.04em">🏁 JORNAL <span style="color:var(--laranja)">IRRACIONAL</span></strong>
-    <span style="border:1px solid var(--roxo);color:#d6c2ff;border-radius:999px;padding:5px 12px;font-size:.82rem;font-weight:700">● ALERTA DO DIA · 29/12/2026</span>
-  </nav>
-  <div style="margin-top:18px;background:var(--vermelho);color:#fff;border-radius:10px;padding:9px 14px;font-weight:800">🔴 URGENTE — antes de compartilhar no grupo da família, confere o carimbo</div>
-  <nav style="display:flex;gap:16px;flex-wrap:wrap;margin-top:16px;color:var(--mut);font-weight:700;font-size:.92rem"><span style="color:var(--laranja)">Últimas</span><span>Política</span><span>Golpes</span><span>IA &amp; Deepfake</span><span>Saúde</span><span>Mais polêmicas</span></nav>
-  <input id="busca" type="search" placeholder="🔎 Pesquisar boato, tema ou fonte…" style="width:100%;margin-top:16px;background:#101016;border:1px solid var(--line);border-radius:999px;color:var(--txt);padding:13px 18px;font-size:1rem">
-  <section style="margin-top:22px;background:linear-gradient(135deg,#06245c,#0a3d91 55%,#04122e);border:1px solid #2b6cb0;border-radius:22px;padding:26px 22px;box-shadow:0 18px 50px rgba(0,0,0,.45)">
-    <div style="letter-spacing:.28em;color:#9fd0ff;font-weight:800;font-size:.8rem">🎺 PARÓDIA · VINHETA EXAGERADA · EDIÇÃO IRRACIONAL</div>
-    <h2 style="font-size:2.2rem;margin:10px 0 4px">Boa noiteee. 🤪</h2>
-    <p style="color:#dbeafe;margin:0;font-size:1.05rem">Começa agora o <strong style="color:var(--laranja)">Jornal Irracional</strong>: onde o boato chega de terno, faz pose de verdade… e leva carimbo FALSO na testa, ao vivo.</p>
-    <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:20px">
-      <div style="flex:1;min-width:180px;background:rgba(255,255,255,.08);border-top:4px solid var(--laranja);border-radius:14px;padding:14px"><strong>🎙️ Bancada dramática</strong><br><span style="color:#bfdbfe">Pausa solene, olhar pra câmera: o fato em 3 linhas.</span></div>
-      <div style="flex:1;min-width:180px;background:rgba(255,255,255,.08);border-top:4px solid var(--roxo);border-radius:14px;padding:14px"><strong>🖥️ Telão do absurdo</strong><br><span style="color:#bfdbfe">A fake entra gigante, sai carimbada FALSO.</span></div>
-      <div style="flex:1;min-width:180px;background:rgba(255,255,255,.08);border-top:4px solid var(--verde);border-radius:14px;padding:14px"><strong>🔗 Fonte no ar</strong><br><span style="color:#bfdbfe">Checagem original clicável, sem esconder.</span></div>
-    </div>
-    <p style="color:#93c5fd;margin:18px 0 0;font-size:.9rem">⚠️ Paródia clara e declarada: não é a Globo, não é o Jornal Nacional, sem logo, marca, trilha, imagem ou voz de apresentadores reais. Pistas da casa: preto, laranja, roxo e 🏁.</p>
+<header class="topo"><div class="topo-in">
+  <div><div class="marca">Telejornal de paródia · Edição da noite</div><h1>Jornal <span>Irracional</span></h1></div>
+  <div class="edicao"><strong>Boa noite</strong><span id="data">Edição de hoje</span><br>Fato primeiro · fonte clicável</div>
+</div></header>
+<div class="alerta"><div class="alerta-in"><b>URGENTE</b><span>Antes de compartilhar no grupo da família, confira o carimbo.</span></div></div>
+<nav><div class="nav-in">
+  <a class="ativo" href="#ultimas">Últimas</a><a href="#video">Vídeos</a><a href="#alertas">Alertas</a><a href="#politica">Política</a><a href="#saude">Saúde</a><a href="#tecnologia">Tecnologia</a><a href="#esporte">Esporte</a>
+  <input id="busca" type="search" placeholder="Pesquisar boato, tema ou fonte" aria-label="Pesquisar">
+</div></nav>
+<main>
+  <section class="hero" id="ultimas">
+    <article>
+      <div class="kicker">Alerta do dia</div>
+      <h2>O boato chega de terno e pose de verdade. Aqui, ele sai carimbado.</h2>
+      <p>Nove histórias polêmicas já checadas por agências reconhecidas, apresentadas como telejornal sério: primeiro o fato, depois a mentira identificada e a fonte original para conferir.</p>
+      <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1400&q=80" alt="Estúdio e equipamentos de jornalismo em cobertura televisiva">
+      <div class="legenda">Imagem ilustrativa de cobertura jornalística. Nenhuma imagem desta página é apresentada como prova do boato.</div>
+    </article>
+    <aside class="manchetes">
+      <h3>Manchetes da edição</h3>
+      <a href="#alertas"><small>Política</small>Urnas de 2026 seguem lacradas; descarte é de modelos antigos</a>
+      <a href="#alertas"><small>Guerra e IA</small>Vídeo de rendição era deepfake, não pronunciamento</a>
+      <a href="#alertas"><small>Saúde</small>5G não espalha vírus; Covid é causada por coronavírus</a>
+      <a href="#alertas"><small>Esporte</small>Vídeo viral do Haaland foi manipulado com inteligência artificial</a>
+      <a href="#alertas"><small>Religião</small>Manchete sobre o Papa nasceu em site de sátira</a>
+    </aside>
   </section>
-  <section style="margin-top:18px;background:linear-gradient(180deg,#071b3f,#04122e);border:1px solid #2b6cb0;border-radius:22px;padding:22px">
-    <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;color:#9fd0ff;font-weight:800"><span>🎬 ESTÚDIO · BANCADA · TELÃO · MAPA-MÚNDI DE LUZINHAS</span><span>🕘 21h00 · AO VIVO*</span></div>
-    <div style="margin-top:18px;display:grid;gap:12px">
-      <p style="margin:0"><strong style="color:var(--laranja)">ÂNCORA 1:</strong> Boa noite. O boato de hoje chegou de terno, gravata e muita confiança.</p>
-      <p style="margin:0"><strong style="color:#d6c2ff">ÂNCORA 2:</strong> Boa noite. Confiança não é fonte. Vamos ao fato, direto no telão.</p>
-      <p style="margin:0"><strong style="color:var(--laranja)">ÂNCORA 1:</strong> E atenção: se aparecer carimbo FALSO, não é defeito da TV. É o jornal funcionando.</p>
-      <p style="margin:0"><strong style="color:#d6c2ff">ÂNCORA 2:</strong> Compartilhe só o card corrigido. O boato solto fica aqui, preso no estúdio.</p>
+
+  <section class="video" id="video">
+    <div class="poster">
+      <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=1400&q=80" alt="Microfone de estúdio em ambiente de transmissão">
+      <div class="play" aria-label="Área reservada para a abertura em vídeo"><span><i></i></span></div>
+      <div class="duracao">ABERTURA</div>
     </div>
-    <div style="margin-top:18px;background:#fff;color:#04122e;border-left:10px solid var(--laranja);border-radius:8px;padding:12px 16px;font-weight:800">TARJA: Jornal Irracional — paródia declarada · fato primeiro · fonte clicável</div>
-    <p style="color:#93c5fd;margin:14px 0 0;font-size:.9rem">*Ao vivo de mentirinha, verdade de verdade. Cenário, diálogo e decoração de telejornal noturno sem marca, logo, trilha ou apresentador real de emissora.</p>
+    <div class="video-txt">
+      <div class="kicker">Vídeo · Abertura diária</div>
+      <h2>Boa noite. Confiança não é fonte.</h2>
+      <p>Espaço da vinheta e da chamada da edição, com bancada, telão e tarja. O vídeo final entra aqui depois da aprovação visual dos jornalistas e do cenário.</p>
+      <div class="tarja">Jornal Irracional — paródia declarada · fato primeiro · fonte clicável</div>
+    </div>
   </section>
-  <h1 style="margin-top:26px;font-size:2.35rem;line-height:1.05">📰 Jornal <span class="l">Irracional</span></h1>
-  <p class="sub" style="font-size:1.08rem">Vacina diária contra fake news: o fato primeiro, o boato carimbado, a fonte do lado. Pra você reconhecer o absurdo antes dele chegar no grupo da família.</p>
-  <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
-    <span style="background:#1e1e28;border:1px solid var(--line);border-radius:999px;padding:8px 14px"><strong style="color:var(--verde)">9</strong> alertas polêmicos</span>
-    <span style="background:#1e1e28;border:1px solid var(--line);border-radius:999px;padding:8px 14px">✅ Fato primeiro</span>
-    <span style="background:#1e1e28;border:1px solid var(--line);border-radius:999px;padding:8px 14px">❌ Fake carimbada</span>
-    <span style="background:#1e1e28;border:1px solid var(--line);border-radius:999px;padding:8px 14px">🔗 Fonte clicável</span>
-  </div>
-  <p class="aviso"><strong>Curadoria responsável:</strong> só entra boato já checado por agência reconhecida. Nada aqui é veredito nosso — cada card resume em linguagem simples e linka a checagem original.</p>
-</header>
-<main id="cards"></main>
-<footer>
-  <strong style="color:var(--txt)">Regra da casa:</strong> nunca compartilhar o boato solto. O botão de compartilhar leva só o card corrigido — fato, carimbo FALSO e fonte juntos. Só entra boato já checado por agência reconhecida; sem checagem, não entra.
-  <p><strong style="color:var(--laranja)">Mais polêmicas da história:</strong> Escola Base · Fabiane Maria de Jesus · mamadeira erótica · Pizzagate · 5G/Covid — edição especial em breve, sempre com fato primeiro.</p>
-  <p><strong style="color:var(--txt)">ÂNCORA 2:</strong> E assim termina o Jornal Irracional. Boa noite, confira antes de compartilhar.</p><p>🏁 Fato primeiro, sempre. Preto, laranja e um toque de roxo — quem conhece, reconhece.</p>
-</footer>
+
+  <section id="alertas">
+    <div class="secao"><h2>Alertas polêmicos</h2><p>Curadoria responsável: só entra boato já checado. Cada card resume a checagem e linka a fonte original.</p></div>
+    <div class="grade" id="cards"></div>
+  </section>
+
+  <section class="regra">
+    <div><h2>Regra da casa</h2><p>Nunca compartilhe o boato solto. O botão de compartilhar leva somente o card corrigido: fato, carimbo FALSO e fonte, sempre juntos.</p></div>
+    <div><h2>Como ler esta edição</h2><p>A manchete apresenta o fato. A caixa cinza mostra o boato identificado. A lista explica por que ele engana e a fonte permite conferir a checagem completa.</p></div>
+  </section>
+</main>
+<footer><div class="pistas"></div><div class="rodape">
+  <div><strong>Jornal Irracional</strong><br>Paródia declarada, sem vínculo com emissoras ou telejornais reais.</div>
+  <div>Boa noite. Confira antes de compartilhar.<br>Fato primeiro, sempre.</div>
+</div></footer>
 <script>
-// Dados do dia — curadoria manual. Formato pensado pra virar JSON diário depois.
 const CARDS = [
- {tema:"Sexo · histórico 2018 · Aos Fatos",fato:"O item do vídeo era brinquedo erótico de sex shop; não houve distribuição em creches.",boato:"Candidato/partido distribuía mamadeira erótica para crianças como “kit gay”.",porque:["Objeto real não prova origem nem destino.","Pânico moral + eleição é receita de viral."],fonteNome:"Aos Fatos",fonteUrl:"https://www.aosfatos.org/noticias/as-dez-checagens-mais-malucas-publicadas-pelo-aos-fatos/"},
- {tema:"Política · 2026 · Aos Fatos",fato:"Urnas usadas em 2026 seguem lacradas; descarte é de modelos antigos.",boato:"TSE destruiu as urnas da eleição de 2026.",porque:["Imagem real, legenda falsa.","Urna antiga fora de uso não é urna do pleito."],fonteNome:"Aos Fatos",fonteUrl:"https://www.aosfatos.org/noticias/tse-urnas-eleicoes-2026/"},
- {tema:"Guerra · 2022 · Lead Stories",fato:"Zelensky não se rendeu; o clipe era deepfake.",boato:"Presidente ucraniano mandando soldados largarem as armas.",porque:["Fato gigante exige vários canais oficiais.","Um clipe sozinho é sinal de alerta."],fonteNome:"Lead Stories",fonteUrl:"http://leadstories.com/hoax-alert/2022/03/fact-check-surrender-video-of-zelenskyy-is-deepfake.html"},
- {tema:"Acidentes · 2026 · Reuters",fato:"Vídeo de helicópteros colidindo é da Malásia, 2024, não do Rio.",boato:"Imagens apresentadas como acidente no Rio de Janeiro.",porque:["Confira origem, data e lugar do vídeo."],fonteNome:"Reuters Fact Check",fonteUrl:"https://www.reuters.com/fact-check/portugues/LFL5KUVZFBKCJE74G2SSI5WJSQ-2026-06-15/"},
- {tema:"Tragédias · 2026 · Lupa",fato:"Prédio desabando é terremoto nas Filipinas, não Venezuela.",boato:"Legenda atribuindo desabamento à Venezuela.",porque:["Tragédia real com legenda trocada espalha pânico."],fonteNome:"Agência Lupa",fonteUrl:"https://www.agencialupa.org/verificacao/2026/06/26/video-mostra-predio-desabando-apos-terremoto-nas-filipinas-nao-na-venezuela/"},
- {tema:"Fim do mundo · 2012 · NASA",fato:"Calendário maia era fim de ciclo, sem planeta Nibiru.",boato:"Maias previram o fim do mundo em 2012.",porque:["Data famosa não é prova científica."],fonteNome:"NASA/JPL",fonteUrl:"https://www.jpl.nasa.gov/blog/2009/11/2012-a-scientific-reality-check"},
- {tema:"Doenças · Full Fact",fato:"5G usa ondas não ionizantes; Covid é causada por vírus.",boato:"Torres de celular espalham coronavírus.",porque:["Coincidência no mapa não é causa."],fonteNome:"Full Fact",fonteUrl:"https://fullfact.org/health/phone-tower-radiation-5g-6g-winter-illness/"},
- {tema:"Religião · 2016 · FactCheck.org",fato:"Papa Francisco não apoiou Trump; site era sátira.",boato:"Papa chocou o mundo ao declarar apoio.",porque:["Manchete compartilhada perde o aviso de sátira."],fonteNome:"FactCheck.org",fonteUrl:"https://www.factcheck.org/2016/10/did-the-pope-endorse-trump/"},
- {tema:"Futebol · 2026 · Lupa",fato:"Vídeo do Haaland assustado com espelho foi manipulado com IA.",boato:"Haaland levando susto do próprio reflexo.",porque:["Vídeo engraçado também precisa de origem."],fonteNome:"Agência Lupa",fonteUrl:"https://www.agencialupa.org/jornalismo/2026/07/09/e-ia-video-de-haaland-se-assustando-com-proprio-reflexo-no-espelho/"}
+ {tema:"Sexo · histórico 2018",editoria:"Polêmica",img:"https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=900&q=80",alt:"Multidão em manifestação pública",fato:"O item do vídeo era brinquedo erótico de sex shop; não houve distribuição em creches.",boato:"Candidato/partido distribuía mamadeira erótica para crianças como “kit gay”.",porque:["Objeto real não prova origem nem destino.","Pânico moral + eleição é receita de viral."],fonteNome:"Aos Fatos",fonteUrl:"https://www.aosfatos.org/noticias/as-dez-checagens-mais-malucas-publicadas-pelo-aos-fatos/"},
+ {tema:"Política · 2026",editoria:"Política",img:"https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?auto=format&fit=crop&w=900&q=80",alt:"Urna e materiais de votação",fato:"Urnas usadas em 2026 seguem lacradas; descarte é de modelos antigos.",boato:"TSE destruiu as urnas da eleição de 2026.",porque:["Imagem real, legenda falsa.","Urna antiga fora de uso não é urna do pleito."],fonteNome:"Aos Fatos",fonteUrl:"https://www.aosfatos.org/noticias/tse-urnas-eleicoes-2026/"},
+ {tema:"Guerra · 2022",editoria:"Mundo",img:"https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80",alt:"Rede global de comunicação vista do espaço",fato:"Zelensky não se rendeu; o clipe era deepfake.",boato:"Presidente ucraniano mandando soldados largarem as armas.",porque:["Fato gigante exige vários canais oficiais.","Um clipe sozinho é sinal de alerta."],fonteNome:"Lead Stories",fonteUrl:"http://leadstories.com/hoax-alert/2022/03/fact-check-surrender-video-of-zelenskyy-is-deepfake.html"},
+ {tema:"Acidentes · 2026",editoria:"Brasil",img:"https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=900&q=80",alt:"Vista urbana ao entardecer",fato:"Vídeo de helicópteros colidindo é da Malásia, 2024, não do Rio.",boato:"Imagens apresentadas como acidente no Rio de Janeiro.",porque:["Confira origem, data e lugar do vídeo."],fonteNome:"Reuters Fact Check",fonteUrl:"https://www.reuters.com/fact-check/portugues/LFL5KUVZFBKCJE74G2SSI5WJSQ-2026-06-15/"},
+ {tema:"Tragédias · 2026",editoria:"Mundo",img:"https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80",alt:"Fachada de edifícios urbanos",fato:"Prédio desabando é terremoto nas Filipinas, não Venezuela.",boato:"Legenda atribuindo desabamento à Venezuela.",porque:["Tragédia real com legenda trocada espalha pânico."],fonteNome:"Agência Lupa",fonteUrl:"https://www.agencialupa.org/verificacao/2026/06/26/video-mostra-predio-desabando-apos-terremoto-nas-filipinas-nao-na-venezuela/"},
+ {tema:"Fim do mundo · 2012",editoria:"Ciência",img:"https://images.unsplash.com/photo-1446776877081-d282a0f896e2?auto=format&fit=crop&w=900&q=80",alt:"Planeta Terra visto do espaço",fato:"Calendário maia era fim de ciclo, sem planeta Nibiru.",boato:"Maias previram o fim do mundo em 2012.",porque:["Data famosa não é prova científica."],fonteNome:"NASA/JPL",fonteUrl:"https://www.jpl.nasa.gov/blog/2009/11/2012-a-scientific-reality-check"},
+ {tema:"Doenças · tecnologia",editoria:"Saúde",img:"https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=80",alt:"Profissional de saúde usando tecnologia",fato:"5G usa ondas não ionizantes; Covid é causada por vírus.",boato:"Torres de celular espalham coronavírus.",porque:["Coincidência no mapa não é causa."],fonteNome:"Full Fact",fonteUrl:"https://fullfact.org/health/phone-tower-radiation-5g-6g-winter-illness/"},
+ {tema:"Religião · 2016",editoria:"Mundo",img:"https://images.unsplash.com/photo-1548407260-da850faa41e3?auto=format&fit=crop&w=900&q=80",alt:"Arquitetura histórica de cidade europeia",fato:"Papa Francisco não apoiou Trump; site era sátira.",boato:"Papa chocou o mundo ao declarar apoio.",porque:["Manchete compartilhada perde o aviso de sátira."],fonteNome:"FactCheck.org",fonteUrl:"https://www.factcheck.org/2016/10/did-the-pope-endorse-trump/"},
+ {tema:"Futebol · 2026",editoria:"Esporte",img:"https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=900&q=80",alt:"Estádio de futebol iluminado",fato:"Vídeo do Haaland assustado com espelho foi manipulado com IA.",boato:"Haaland levando susto do próprio reflexo.",porque:["Vídeo engraçado também precisa de origem."],fonteNome:"Agência Lupa",fonteUrl:"https://www.agencialupa.org/jornalismo/2026/07/09/e-ia-video-de-haaland-se-assustando-com-proprio-reflexo-no-espelho/"}
 ];
-
-const main = document.getElementById("cards");
-CARDS.forEach((c, i) => {
-  const el = document.createElement("article");
-  el.className = "card";
-  el.innerHTML = `
-    <div class="tag">🚨 Alerta de boato · ${c.tema}</div>
-    <p class="fato"><span class="ok">✅ O FATO:</span> ${c.fato}</p>
-    <div class="boato"><span class="carimbo">FALSO</span><br>❌ O boato: ${c.boato}</div>
-    <ul class="porque">${c.porque.map(p => `<li>${p}</li>`).join("")}</ul>
-    <p class="fonte">Fonte: <a href="${c.fonteUrl}" target="_blank" rel="noopener">${c.fonteNome}</a></p>
-    <div class="acoes">
-      <button class="principal" data-share="${i}">Compartilhar card corrigido</button>
-    </div>
-    <p class="pergunta">Você já tinha visto esse boato?
-      <button data-voto="sim" aria-pressed="false">Já tinha visto</button>
-      <button data-voto="nao" aria-pressed="false">Primeira vez</button>
-      <span data-resultado></span>
-    </p>`;
-  main.appendChild(el);
+document.getElementById("data").textContent = new Intl.DateTimeFormat("pt-BR",{weekday:"long",day:"numeric",month:"long",year:"numeric"}).format(new Date());
+const grade=document.getElementById("cards");
+CARDS.forEach((c,i)=>{
+ const el=document.createElement("article");el.className="card";
+ el.innerHTML=`<img src="${c.img}" alt="${c.alt}" loading="lazy"><div class="tag">${c.editoria} · ${c.tema}</div><h3><span class="fato-label">O FATO:</span> ${c.fato}</h3><div class="boato"><span class="carimbo">FALSO</span><br><strong>O boato:</strong> ${c.boato}</div><ul class="porque">${c.porque.map(x=>`<li>${x}</li>`).join("")}</ul><p class="fonte">Fonte: <a href="${c.fonteUrl}" target="_blank" rel="noopener">${c.fonteNome}</a> · imagem ilustrativa</p><div class="acoes"><button class="principal" data-share="${i}">Compartilhar card corrigido</button></div><p class="pergunta">Você já tinha visto esse boato? <button data-voto="sim" aria-pressed="false">Já tinha visto</button> <button data-voto="nao" aria-pressed="false">Primeira vez</button> <span data-resultado></span></p>`;
+ grade.appendChild(el);
 });
-
-// Compartilhar SÓ o card corrigido: fato + carimbo + fonte, sempre juntos.
-document.querySelectorAll("[data-share]").forEach(btn => {
-  btn.addEventListener("click", async () => {
-    const c = CARDS[Number(btn.dataset.share)];
-    const texto = `💉 Vacina contra boato\n✅ FATO: ${c.fato}\n❌ BOATO FALSO: ${c.boato}\nFonte: ${c.fonteUrl}\nNão repasse o boato. Repasse a vacina.`;
-    if (navigator.share) { try { await navigator.share({ text: texto }); return; } catch (e) {} }
-    try { await navigator.clipboard.writeText(texto); btn.textContent = "Card corrigido copiado ✓"; }
-    catch (e) { btn.textContent = "Não consegui copiar — copia manualmente"; }
-    setTimeout(() => btn.textContent = "Compartilhar card corrigido", 2500);
-  });
+document.querySelectorAll("[data-share]").forEach(btn=>btn.addEventListener("click",async()=>{
+ const c=CARDS[Number(btn.dataset.share)];
+ const texto=`Jornal Irracional\nFATO: ${c.fato}\nBOATO FALSO: ${c.boato}\nFonte: ${c.fonteUrl}\nNão repasse o boato. Repasse o card corrigido.`;
+ if(navigator.share){try{await navigator.share({text:texto});return}catch(e){}}
+ try{await navigator.clipboard.writeText(texto);btn.textContent="Card corrigido copiado"}catch(e){btn.textContent="Não consegui copiar"}
+ setTimeout(()=>btn.textContent="Compartilhar card corrigido",2500);
+}));
+const votos=JSON.parse(localStorage.getItem("jornal-irracional-votos")||"{}");
+document.querySelectorAll(".card").forEach((card,i)=>{
+ const botoes=card.querySelectorAll("[data-voto]"),resultado=card.querySelector("[data-resultado]");
+ const pintar=()=>{botoes.forEach(b=>b.setAttribute("aria-pressed",String(votos[i]===b.dataset.voto)));resultado.textContent=votos[i]?" Obrigado pela resposta.":""};
+ botoes.forEach(b=>b.addEventListener("click",()=>{votos[i]=b.dataset.voto;localStorage.setItem("jornal-irracional-votos",JSON.stringify(votos));pintar()}));pintar();
 });
-
-// Métrica de prevenção (local, no aparelho): já tinha visto o boato?
-const votos = JSON.parse(localStorage.getItem("boato-do-dia-votos") || "{}");
-document.querySelectorAll(".card").forEach((card, i) => {
-  const botoes = card.querySelectorAll("[data-voto]");
-  const resultado = card.querySelector("[data-resultado]");
-  const pintar = () => {
-    botoes.forEach(b => b.setAttribute("aria-pressed", String(votos[i] === b.dataset.voto)));
-    resultado.textContent = votos[i] ? " Obrigado — isso mede se a vacina chegou antes do boato." : "";
-  };
-  botoes.forEach(b => b.addEventListener("click", () => {
-    votos[i] = b.dataset.voto;
-    localStorage.setItem("boato-do-dia-votos", JSON.stringify(votos));
-    pintar();
-  }));
-  pintar();
-});
-document.getElementById("busca").addEventListener("input", e=>{
-  const q=e.target.value.toLowerCase();
-  document.querySelectorAll(".card").forEach(c=>{c.style.display=c.textContent.toLowerCase().includes(q)?"":"none"});
+document.getElementById("busca").addEventListener("input",e=>{
+ const q=e.target.value.toLowerCase();
+ document.querySelectorAll(".card").forEach(c=>c.style.display=c.textContent.toLowerCase().includes(q)?"":"none");
 });
 </script>
 </body>
