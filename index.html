@@ -135,11 +135,11 @@ Fato primeiro. Boato carimbado <b style="background:#c8102e;color:#fff;padding:2
   <button id="radio-play" style="background:#ff7a00;color:#111;border:0;border-radius:999px;padding:13px 24px;font-size:1.05rem;font-weight:800;cursor:pointer">▶ Ouvir nossa obra de arte</button>
   <button id="radio-stop-top" style="background:#fff;color:#111;border:2px solid #ff7a00;border-radius:999px;padding:13px 24px;font-size:1.05rem;font-weight:800;cursor:pointer">⏹ Parar agora</button>
  </div>
- <p id="radio-status" aria-live="polite" style="margin:6px 0;opacity:.9">Parado. Ordem da rádio: 🇷🇺 russo → 🇯🇵 japonês → 🇧🇷 brasileiro por último.</p>
+ <p id="radio-status" aria-live="polite" style="margin:6px 0;opacity:.9">Parado. Ordem da rádio: 🇷🇺 russo Suno Locutores → 🇯🇵 japonês Suno (slot aguardando recarga gratuita das 22:43) → 🇧🇷 brasileiro Suno Locutores por último.</p>
  <ol style="margin:10px 0;padding-left:22px;line-height:2">
-  <li><button class="radio-track" data-lang="ru">🇷🇺 Giro Irracional 30 — russo (30s)</button></li>
-  <li><button class="radio-track" data-lang="ja">🇯🇵 Giro Irracional 30 — japonês (30s)</button></li>
-  <li><button class="radio-track" data-lang="pt">🇧🇷 Giro Irracional 30 — brasileiro, sempre por último (30s)</button></li>
+  <li><button class="radio-track" data-lang="ru">🇷🇺 Giro Irracional 30 — russo Suno Locutores (0:29 no player)</button> <a href="https://suno.com/song/b06d2c96-1c10-4af0-9649-18542ed8e458" target="_blank" rel="noopener" style="color:#ffd9a8">obra no Suno</a></li>
+  <li><button class="radio-track" data-lang="ja" disabled aria-disabled="true" style="opacity:.55;cursor:not-allowed">🇯🇵 Giro Irracional 30 — japonês Suno: aguardando recarga gratuita 22:43</button></li>
+  <li><button class="radio-track" data-lang="pt">🇧🇷 Giro Irracional 30 — brasileiro Suno Locutores, sempre por último (0:30)</button> <a href="https://suno.com/song/2aaef5b7-1c1f-4c22-a55c-90441de40d6c" target="_blank" rel="noopener" style="color:#ffd9a8">obra no Suno</a></li>
  </ol>
  <details style="margin-top:10px;background:rgba(255,255,255,.08);border-radius:12px;padding:12px">
   <summary style="cursor:pointer;font-weight:700">Tradução das músicas gringas</summary>
@@ -155,7 +155,7 @@ Fato primeiro. Boato carimbado <b style="background:#c8102e;color:#fff;padding:2
 <script>
 (function(){
  var audio=document.getElementById('radio-audio'),status=document.getElementById('radio-status');
- var ordem=['ru','ja','pt'],nomes={ru:'🇷🇺 russo',ja:'🇯🇵 japonês',pt:'🇧🇷 brasileiro (último)'};
+ var ordem=['ru','pt'] /* ja Suno pendente: slot reservado, entra entre ru e pt quando existir */,nomes={ru:'🇷🇺 russo Suno Locutores',ja:'🇯🇵 japonês Suno (pendente)',pt:'🇧🇷 brasileiro Suno Locutores (último)'};
  var tracks={ru:'giro-irracional-30-ru.mp3.js',ja:'giro-irracional-30-ja.mp3.js',pt:'giro-irracional-30-pt.mp3.js'};
  var atual=null,tocando=false;
  audio.volume=0.5;audio.loop=false;
