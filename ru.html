@@ -10,27 +10,27 @@
 :root{--azul:#04122e;--azul2:#0a2a5e;--azul3:#0f4c9c;--laranja:#ff7a1a;--roxo:#8b5cf6;--vermelho:#c8102e;--verde:#137333;--ink:#f8fafc;--mut:#aeb9cc;--line:#26334d;--bg:#020617;--card:#0b1220}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.5}
 a{color:var(--azul3)}img,video{display:block;max-width:100%}
-.topbar{background:#020b1d;color:#c7d6f2;font-size:.82rem}
-.topbar .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:7px 20px}
+.topbar{background:#020b1d;color:#c7d6f2;font-size:.74rem;line-height:1.25}
+.topbar .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:3px 20px}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 .masthead{background:linear-gradient(120deg,var(--azul) 0%,var(--azul2) 58%,#123a7d 100%);color:#fff;border-bottom:4px solid var(--laranja)}
-.masthead .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:26px;padding-bottom:22px;flex-wrap:wrap}
-.logo{font-size:clamp(2rem,5vw,3.4rem);font-weight:900;letter-spacing:-.02em;line-height:1;text-transform:uppercase}
+.masthead .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:10px;padding-bottom:9px;flex-wrap:wrap}
+.logo{font-size:clamp(1.45rem,3.2vw,2.15rem);font-weight:900;letter-spacing:-.02em;line-height:1;text-transform:uppercase}
 .logo span{color:var(--laranja)}
-.logo small{display:block;font-size:.82rem;font-weight:700;letter-spacing:.32em;color:#9fc2f5;margin-top:8px;text-transform:uppercase}
-.edicao{text-align:right;color:#dbeafe;font-size:.92rem}
+.logo small{display:block;font-size:.68rem;font-weight:700;letter-spacing:.22em;color:#9fc2f5;margin-top:3px;text-transform:uppercase}
+.edicao{text-align:right;color:#dbeafe;font-size:.8rem;line-height:1.3}
 .edicao strong{display:block;color:#fff;font-size:1rem}
-.ao-vivo{display:inline-block;margin-top:8px;border:1px solid #3f6db3;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.08em}
+.ao-vivo{display:inline-block;margin-top:4px;border:1px solid #3f6db3;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.08em}
 .ao-vivo i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--vermelho);margin-right:7px}
 nav.editorias{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
 nav.editorias .wrap{display:flex;gap:4px;align-items:center;overflow-x:auto;padding-top:0;padding-bottom:0}
-nav.editorias button{appearance:none;border:0;background:none;font:inherit;font-weight:700;color:var(--ink);padding:14px 14px;cursor:pointer;white-space:nowrap;border-bottom:3px solid transparent}
+nav.editorias button{appearance:none;border:0;background:none;font:inherit;font-size:.92rem;font-weight:700;color:var(--ink);padding:7px 10px;cursor:pointer;white-space:nowrap;border-bottom:3px solid transparent}
 nav.editorias button:hover{color:var(--azul3)}
 nav.editorias button[aria-pressed="true"]{color:var(--azul3);border-bottom-color:var(--laranja)}
-.busca{margin-left:auto;padding:8px 0}
-.busca input{border:1px solid var(--line);border-radius:999px;padding:9px 16px;font:inherit;min-width:220px;background:var(--bg)}
+.busca{margin-left:auto;padding:3px 0}
+.busca input{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font:inherit;min-width:220px;background:var(--bg)}
 .alerta{background:var(--vermelho);color:#fff;font-weight:800}
-.alerta .wrap{padding-top:10px;padding-bottom:10px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.alerta .wrap{padding-top:5px;padding-bottom:5px;font-size:.92rem;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
 .alerta .rotulo{background:#fff;color:var(--vermelho);border-radius:4px;padding:2px 9px;font-size:.78rem;letter-spacing:.1em}
 main{padding:30px 0 10px}
 .hero{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(280px,1fr);gap:26px;align-items:start}
@@ -104,8 +104,8 @@ body{background:#020617;color:#f8fafc}a{color:#7dd3fc}nav.editorias{background:#
 
 /* Jornal Irracional 2.0 · homepage aprovada · BizaRRo */
 body{background:radial-gradient(900px 420px at 85% -80px,rgba(15,76,156,.55),transparent 60%),#020617}
-.redacao-bar{background:#000;border-bottom:1px solid #26334d;color:#dbeafe;font-size:.84rem}
-.redacao-bar .wrap{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.redacao-bar{background:#000;border-bottom:1px solid #26334d;color:#dbeafe;font-size:.76rem;line-height:1.25}
+.redacao-bar .wrap{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-top:4px;padding-bottom:4px}
 .redacao-bar .live{color:#fff;font-weight:900;letter-spacing:.12em}.redacao-bar .live i{display:inline-block;width:9px;height:9px;border-radius:50%;background:#c8102e;margin-right:7px;box-shadow:0 0 0 4px rgba(200,16,46,.22)}
 .redacao-bar a{color:#ffb26b;font-weight:800;text-decoration:none}.redacao-bar a:hover{text-decoration:underline}
 .masthead{background:linear-gradient(115deg,#000 0%,#04122e 45%,#0a2a5e 100%)}
@@ -116,8 +116,8 @@ nav.editorias .atalhos{display:flex;gap:2px;align-items:center;margin-left:8px}n
 </head>
 <body>
 <div class="redacao-bar" aria-label="Панель редакции"><div class="wrap"><span class="live"><i></i>🇷🇺 РЕДАКЦИЯ · ВЕЧЕРНИЙ ВЫПУСК</span><span>30 декабря 2026 · сначала факт · источник по ссылке</span><span><a href="index.html">Português版</a> · <a href="ja.html">日本語版</a> · <a href="livro.html">Гостевая книга</a></span></div></div>
-<section style="background:#020617;color:#f8fafc;border-bottom:4px solid #ff7a1a;padding:18px 20px;text-align:center;font-family:system-ui">
-<strong style="font-size:1.3rem">Дезинформация, которая информирует.</strong><br>
+<section style="background:#020617;color:#f8fafc;border-bottom:4px solid #ff7a1a;padding:6px 14px;text-align:center;font-family:system-ui;font-size:.86rem;line-height:1.35">
+<strong style="font-size:1rem">Дезинформация, которая информирует.</strong><br>
 Сначала факт. Слух со штампом <b style="background:#c8102e;color:#fff;padding:2px 8px">ЛОЖЬ</b>. Уже в эфире.<br>
 <a href="index.html">Português</a> · <a href="ja.html">日本語版</a> · <a href="https://www.instagram.com/ojornalirracional/">Instagram</a> · <a href="https://www.threads.com/@ojornalirracional">Threads</a> · <a href="https://www.youtube.com/@jornalirracionaloficial">YouTube</a> · <span>TikTok</span> · <span>X</span>
 <div style="font-size:.8rem;color:#aeb9cc">Обновлено 2026-12-30 America/Sao_Paulo · BizaRRo</div> · <a href="livro.html">Гостевая книга</a></section>
