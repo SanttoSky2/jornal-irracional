@@ -101,9 +101,22 @@ footer .creditos{border-top:1px solid #24457c;margin-top:22px;padding-top:16px;f
 
 /* Sequência 2026-12-30: fundo preto/azul-noite, sem redesenho */
 body{background:#020617;color:#f8fafc}a{color:#7dd3fc}nav.editorias{background:#020b1d}.busca input{background:#0b1220;color:#f8fafc}.linha-fina,.fato,.porque{color:#d7deeb}.boato{background:#111827;color:#d7deeb}.boato .carimbo{background:transparent}.manchetes h2,.numero strong,.cabecalho-secao h2{color:#9fc2f5}.cabecalho-secao{border-bottom-color:#ff7a1a}.pergunta button{background:#0b1220;color:#f8fafc}.tarja{background:#0b1220;color:#f8fafc}
+
+/* Jornal Irracional 2.0 · homepage aprovada · BizaRRo */
+body{background:radial-gradient(900px 420px at 85% -80px,rgba(15,76,156,.55),transparent 60%),#020617}
+.redacao-bar{background:#000;border-bottom:1px solid #26334d;color:#dbeafe;font-size:.84rem}
+.redacao-bar .wrap{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.redacao-bar .live{color:#fff;font-weight:900;letter-spacing:.12em}.redacao-bar .live i{display:inline-block;width:9px;height:9px;border-radius:50%;background:#c8102e;margin-right:7px;box-shadow:0 0 0 4px rgba(200,16,46,.22)}
+.redacao-bar a{color:#ffb26b;font-weight:800;text-decoration:none}.redacao-bar a:hover{text-decoration:underline}
+.masthead{background:linear-gradient(115deg,#000 0%,#04122e 45%,#0a2a5e 100%)}
+nav.editorias .atalhos{display:flex;gap:2px;align-items:center;margin-left:8px}nav.editorias .atalhos a{color:#ffb26b;font-weight:900;text-decoration:none;padding:14px 10px;white-space:nowrap;border-bottom:3px solid transparent}nav.editorias .atalhos a:hover{border-bottom-color:#ff7a1a}
+.ji2-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.ji2-card{background:linear-gradient(160deg,#0b1220,#071225);border:1px solid #26334d;border-top:4px solid #ff7a1a;border-radius:14px;padding:20px}.ji2-card h3{margin:8px 0}.ji2-card p{color:#d7deeb}.ji2-selo{display:inline-block;background:#c8102e;color:#fff;font-weight:900;letter-spacing:.12em;padding:3px 10px;border-radius:5px;transform:rotate(-2deg)}.ji2-fato{background:#177245;transform:none}.ji2-card a{color:#ffb26b;font-weight:800}
+@media(max-width:920px){.ji2-grid{grid-template-columns:1fr}nav.editorias .atalhos{display:none}}
 </style>
 </head>
-<body><section style="background:#020617;color:#f8fafc;border-bottom:4px solid #ff7a1a;padding:18px 20px;text-align:center;font-family:system-ui">
+<body>
+<div class="redacao-bar" aria-label="Панель редакции"><div class="wrap"><span class="live"><i></i>🇷🇺 РЕДАКЦИЯ · ВЕЧЕРНИЙ ВЫПУСК</span><span>30 декабря 2026 · сначала факт · источник по ссылке</span><span><a href="index.html">Português版</a> · <a href="ja.html">日本語版</a> · <a href="livro.html">Гостевая книга</a></span></div></div>
+<section style="background:#020617;color:#f8fafc;border-bottom:4px solid #ff7a1a;padding:18px 20px;text-align:center;font-family:system-ui">
 <strong style="font-size:1.3rem">Дезинформация, которая информирует.</strong><br>
 Сначала факт. Слух со штампом <b style="background:#c8102e;color:#fff;padding:2px 8px">ЛОЖЬ</b>. Уже в эфире.<br>
 <a href="index.html">Português</a> · <a href="ja.html">日本語版</a> · <a href="https://www.instagram.com/ojornalirracional/">Instagram</a> · <a href="https://www.threads.com/@ojornalirracional">Threads</a> · <a href="https://www.youtube.com/@jornalirracionaloficial">YouTube</a> · <span>TikTok</span> · <span>X</span>
@@ -123,7 +136,7 @@ body{background:#020617;color:#f8fafc}a{color:#7dd3fc}nav.editorias{background:#
     <button data-filtro="Здоровье" aria-pressed="false">Здоровье</button>
     <button data-filtro="Культура" aria-pressed="false">Культура</button>
     <button data-filtro="Спорт" aria-pressed="false">Спорт</button>
-    <label class="busca"><input id="busca" type="search" placeholder="Искать слух, тему или источник" aria-label="Искать слух, тему или источник"></label>
+    <span class="atalhos"><a href="#alertas">Выпуск</a><a href="#checagem">Проверка</a><a href="#radio">Радио</a><a href="#hora-do-lanche">Час перекуса</a><a href="#idiomas">Языки</a></span><label class="busca"><input id="busca" type="search" placeholder="Искать слух, тему или источник" aria-label="Искать слух, тему или источник"></label>
   </div>
 </nav>
 <div class="wrap" style="display:flex;gap:14px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px;font-size:.92rem"><strong>Связанный фейк:</strong> <a href="#alerta-1">Последнее</a> <a href="#alerta-2">Политика</a> <a href="#alerta-3">Мир</a> <a href="#alerta-7">Здоровье</a> <a href="#alerta-1">Культура</a> <a href="#alerta-9">Спорт</a></div>
@@ -255,7 +268,10 @@ body{background:#020617;color:#f8fafc}a{color:#7dd3fc}nav.editorias{background:#
       <article><h3>3. Источник по ссылке</h3><p>Каждое предупреждение ссылается на оригинальную проверку ответственного агентства. Без признанной проверки слух не входит.</p></article>
     </div>
   </section>
-  <section class="bloco" id="contato" aria-label="Контакт и соцсети">
+  <section class="bloco" id="checagem" aria-label="Проверка дня"><div class="cabecalho-secao"><h2>Проверка дня</h2><p>Утверждение, первичный источник, независимая проверка и записанное расхождение. Без выдуманных ссылок, метрик и происхождения.</p></div><div class="ji2-grid"><article class="ji2-card"><span class="ji2-selo ji2-fato">СРОЧНЫЙ ФАКТ</span><h3>Жара под красным предупреждением</h3><p>15 штатов и DF до 23:59 сегодня. Первичный источник INMET указан; отсутствие прямой ссылки на конкретное предупреждение записано как расхождение.</p><a href="https://avisos.inmet.gov.br/" target="_blank" rel="noopener">INMET — портал предупреждений</a></article><article class="ji2-card"><span class="ji2-selo">ЛОЖЬ СО ШТАМПОМ</span><h3>Слух не ходит отдельно</h3><p>Каждый слух идёт со штампом ЛОЖЬ, сначала факт и проверка по ссылке рядом.</p><a href="#alertas">Смотреть проверенные предупреждения</a></article><article class="ji2-card"><span class="ji2-selo ji2-fato">ИСТОЧНИК ПО ССЫЛКЕ</span><h3>Доказательство в каждой карточке</h3><p>IBGE, INMET, Caixa и агентства проверки связаны по пунктам.</p><a href="index.html">Проверяемые заголовки на португальском</a></article></div></section>
+<section class="bloco" id="hora-do-lanche" aria-label="Час перекуса"><div class="cabecalho-secao"><h2>Час перекуса</h2><p>Смешной фейк каждый день в 16:00, всегда со штампом ЛОЖЬ и сначала факт.</p></div><div class="ji2-grid"><article class="ji2-card" style="grid-column:1/-1"><span class="ji2-selo">ЛОЖЬ</span><h3>Никто не заменит ваш перекус насекомым</h3><p><strong>Сначала факт:</strong> видео о замене мяса насекомыми правительством было обработано ИИ. Слух со штампом <strong>ЛОЖЬ</strong>.</p><a href="https://bandnewsmt.com.br/2026/12/08/e-fake-que-jornal-nacional-anunciou-que-governo-federal-vai-substituir-carne-por-inseto-video-foi-manipulado-com-ia/" target="_blank" rel="noopener">Источник: Fato ou Fake / Band</a></article></div></section>
+<section class="bloco" id="idiomas" aria-label="Многоязычные выпуски"><div class="cabecalho-secao"><h2>🇷🇺 Многоязычные выпуски</h2><p>Сатирические новости на португальском, японском и русском. Флаг только в иностранной версии, соответствующей страны.</p></div><div class="ji2-grid"><article class="ji2-card"><span class="ji2-selo ji2-fato">PT</span><h3>Português</h3><p>Сегодняшний выпуск, радио, нарезки и архив.</p><a href="index.html">Открыть португальскую версию</a></article><article class="ji2-card"><span class="ji2-selo ji2-fato">JA</span><h3>日本語版</h3><p>Японская версия Jornal Irracional.</p><a href="ja.html">Открыть японскую версию</a></article><article class="ji2-card"><span class="ji2-selo ji2-fato">RU</span><h3>🇷🇺 Русская версия</h3><p>Русская версия Jornal Irracional.</p><a href="#alertas">Смотреть этот выпуск</a></article></div></section>
+<section class="bloco" id="contato" aria-label="Контакт и соцсети">
     <div class="cabecalho-secao"><h2>Контакт · поговорите с BizaRRo</h2><p>Официальные соцсети Jornal Irracional. Нашли слух? Пришлите через соцсеть, которой пользуетесь — сначала факт, всегда с источником.</p></div>
     <div class="metodo">
       <article><h3>Соцсети</h3><p>
