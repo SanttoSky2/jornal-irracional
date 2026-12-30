@@ -127,6 +127,49 @@ Fato primeiro. Boato carimbado <b style="background:#c8102e;color:#fff;padding:2
 <div class="alerta"><div class="wrap"><span class="rotulo">URGENTE</span><span>Antes de compartilhar no grupo da família, confira o carimbo: fato primeiro, boato marcado FALSO, fonte ao lado.</span></div></div>
 
 <main class="wrap">
+<!-- 🎵 Seção musical — Giro Irracional 30 · BizaRRo -->
+<section id="giro" aria-label="Giro Irracional 30 — resumo musical do dia" style="background:linear-gradient(135deg,#0a1128,#101a3a 60%,#1a0f2e);color:#fff;border-radius:16px;padding:16px 18px;margin:0 auto 22px;border:1px solid #ff7a00;box-shadow:0 0 18px rgba(255,122,0,.35),0 0 32px rgba(140,60,255,.25)">
+  <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between">
+    <div><strong style="font-size:1.15rem">🎵 Giro Irracional 30</strong> <span style="opacity:.85">— o resumo do dia em 30 segundos · fato primeiro, FALSO visível, fonte na mão</span></div>
+    <div role="group" aria-label="Idioma da música">
+      <button data-lang="pt" class="giro-lang">🇧🇷 PT</button>
+      <button data-lang="ru" class="giro-lang">🇷🇺 RU</button>
+      <button data-lang="ja" class="giro-lang">🇯🇵 JA</button>
+    </div>
+  </div>
+  <button id="giro-play" style="display:none;margin-top:12px;background:#ff7a00;color:#111;border:0;border-radius:999px;padding:12px 22px;font-size:1.05rem;font-weight:700;cursor:pointer">▶ Ouvir o Giro</button>
+  <audio id="giro-audio" preload="auto"></audio>
+  <p style="margin:10px 0 0;opacity:.75;font-size:.85rem">Equipe delegada do ecossistema BizaRRo · música do dia gerada junto da edição</p>
+</section>
+<style>.giro-lang{background:transparent;color:#fff;border:1px solid #ff7a00;border-radius:999px;padding:6px 14px;cursor:pointer;font-weight:600}.giro-lang[aria-pressed="true"]{background:#ff7a00;color:#111}</style>
+<script>
+(function(){
+  var audio=document.getElementById('giro-audio'), btn=document.getElementById('giro-play'), atual='pt', carregando=null;
+  var tracks={pt:'giro-irracional-30-pt.mp3.js',ru:'giro-irracional-30-ru.mp3.js',ja:'giro-irracional-30-ja.mp3.js'};
+  audio.volume=0.35; audio.loop=false;
+  function tocar(){ var p=audio.play(); if(p) p.catch(function(){ btn.style.display='inline-block'; }); }
+  function carregar(lang,auto){
+    atual=lang;
+    if(carregando===lang) return;
+    carregando=lang;
+    fetch(tracks[lang]).then(function(r){return r.text();}).then(function(t){
+      if(atual!==lang) return;
+      audio.src=t.trim(); audio.currentTime=0;
+      if(auto) tocar(); else btn.style.display='inline-block';
+    }).catch(function(){ btn.style.display='inline-block'; });
+  }
+  carregar('pt',true);
+  btn.addEventListener('click',function(){ btn.style.display='none'; if(audio.src) tocar(); else carregar(atual,true); });
+  document.querySelectorAll('.giro-lang').forEach(function(b){
+    b.setAttribute('aria-pressed', b.dataset.lang==='pt' ? 'true' : 'false');
+    b.addEventListener('click',function(){
+      document.querySelectorAll('.giro-lang').forEach(function(x){x.setAttribute('aria-pressed','false');});
+      b.setAttribute('aria-pressed','true'); btn.style.display='none'; carregar(b.dataset.lang,true);
+    });
+  });
+})();
+</script>
+
   <section style="background:#fff;border:1px solid #dfe3ea;border-radius:14px;padding:18px 20px;margin-bottom:22px"><h2 style="margin:0 0 8px">Previsão do Tempo Absurda</h2><p style="margin:0 0 6px"><strong>FATO primeiro:</strong> a Apac desmentiu tornado em Pernambuco/Triunfo em 13/12; os vídeos que circularam eram da Indonésia e de Cascavel (PR).</p><p style="margin:0 0 6px"><b style="background:#c8102e;color:#fff;padding:2px 8px">FALSO</b> <strong>O boato:</strong> tornado devastando Pernambuco. Não é alerta real — é boato carimbado.</p><p style="margin:0">Fonte: <a href="https://politicadiaria.com.br/checagem/tornado-pernambuco-13-dezembro-2026-falso-videos-de-outros-lugares">Política Diária — checagem do tornado em Pernambuco</a></p><p style="font-size:1.4rem;margin:10px 0 0">🇧🇷 🇯🇵 🇷🇺</p></section>
   <div class="hero">
     <div>
