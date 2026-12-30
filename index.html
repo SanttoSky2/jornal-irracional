@@ -146,10 +146,10 @@ Fato primeiro. Boato carimbado <b style="background:#c8102e;color:#fff;padding:2
   <button id="radio-stop-top" style="background:#fff;color:#222;border:1px solid #bbb;border-radius:999px;padding:8px 16px;cursor:pointer">Parar ■</button>
  </div>
  <p id="radio-status" aria-live="polite" style="margin:8px 14px 4px;color:#666;font-size:.88rem">Parado. Sem autoplay — você escolhe ouvir ou silêncio.</p>
- <p style="margin:4px 14px;color:#666;font-size:.88rem">A seguir: japonês <span style="color:#999">(aguardando recarga 22:43)</span> · depois brasileiro, sempre por último.</p>
+ <p style="margin:4px 14px;color:#666;font-size:.88rem">A seguir: japonês (áudio local conferido, 30s; versão Suno pendente de créditos) · depois brasileiro, sempre por último.</p>
  <div style="display:flex;gap:8px;flex-wrap:wrap;margin:8px 14px 0;font-size:.88rem">
   <button class="radio-track" data-lang="ru">🇷🇺 russo</button>
-  <button class="radio-track" data-lang="ja" disabled aria-disabled="true" style="opacity:.45;cursor:not-allowed">🇯🇵 japonês</button>
+  <button class="radio-track" data-lang="ja">🇯🇵 japonês</button>
   <button class="radio-track" data-lang="pt">🇧🇷 brasileiro · último</button>
   <a href="https://suno.com/song/b06d2c96-1c10-4af0-9649-18542ed8e458" target="_blank" rel="noopener" style="color:#666;align-self:center">RU no Suno</a>
   <a href="https://suno.com/song/2aaef5b7-1c1f-4c22-a55c-90441de40d6c" target="_blank" rel="noopener" style="color:#666;align-self:center">PT no Suno</a>
@@ -168,14 +168,14 @@ Fato primeiro. Boato carimbado <b style="background:#c8102e;color:#fff;padding:2
 <script>
 (function(){
  var audio=document.getElementById('radio-audio'),status=document.getElementById('radio-status'),now=document.getElementById('radio-now'),langLabel=document.getElementById('radio-lang');
- var ordem=['ru','pt'],nomes={ru:'Giro 30 · russo',ja:'Giro 30 · japonês',pt:'Giro 30 · brasileiro (último)'};
+ var ordem=['ru','ja','pt'],nomes={ru:'Giro 30 · russo',ja:'Giro 30 · japonês',pt:'Giro 30 · brasileiro (último)'};
  var tracks={ru:'giro-irracional-30-ru.mp3.js',ja:'giro-irracional-30-ja.mp3.js',pt:'giro-irracional-30-pt.mp3.js'};
  var atual=null,tocando=false;audio.volume=0.5;audio.loop=false;
  function marcar(){document.querySelectorAll('.radio-track').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===atual?'true':'false');});}
  function parar(msg){tocando=false;audio.pause();audio.currentTime=0;atual=null;marcar();now.textContent='Agora: Giro 30 · russo';if(langLabel)langLabel.textContent='idioma: russo';status.textContent=msg||'Parado.';}
  function tocar(lang){atual=lang;tocando=true;marcar();now.textContent='Agora: '+nomes[lang];if(langLabel)langLabel.textContent='idioma: '+({ru:'russo',ja:'japonês',pt:'brasileiro'}[lang]||lang);status.textContent='Carregando…';
   fetch(tracks[lang]).then(function(r){return r.text();}).then(function(t){if(!tocando||atual!==lang)return;audio.src=t.trim();audio.currentTime=0;return audio.play();})
-  .then(function(){if(tocando)status.textContent='Tocando · a seguir: '+(lang==='ru'?'japonês (pendente) · brasileiro por último':'fim da fila');})
+  .then(function(){if(tocando)status.textContent='Tocando · a seguir: '+(lang==='ru'?'japonês · brasileiro por último':lang==='ja'?'brasileiro, sempre por último':'fim da fila');})
   .catch(function(){status.textContent='Toque em Ouvir para começar.';});}
  document.getElementById('radio-play').addEventListener('click',function(){tocar('ru');});
  document.getElementById('radio-stop-top').addEventListener('click',function(){parar();});
@@ -194,7 +194,7 @@ Fato primeiro. Boato carimbado <b style="background:#c8102e;color:#fff;padding:2
           Seu navegador não reproduz vídeo. Edição 01 PT v5 com voz, quadro único sem mosaico (51,1s): fato primeiro, boato carimbado FALSO, fonte clicável.
         </video>
       </div>
-      <p class="legenda">Edição 01 PT v5 com voz, quadro único sem mosaico 🇧🇷 🇯🇵 🇷🇺 (51,1s, 1280×720), âncoras fictícios do estúdio virtual. Fato primeiro, boato carimbado FALSO, fonte clicável. Redação virtual e telão de checagem. Arte: equipe delegada do ecossistema BizaRRo.</p>
+      <p class="legenda">Edição 01 PT v5 com voz, quadro único sem mosaico 🇧🇷 🇯🇵 🇷🇺 (51,1s, 1280×720), âncoras fictícios do estúdio virtual. Fato primeiro, boato carimbado FALSO, fonte clicável. Redação virtual e telão de checagem. Arte: equipe delegada do ecossistema BizaRRo.</p><p class="legenda"><strong>Versão de referência do site:</strong> horizontal limpa, quadro único, 51,1s. O vertical de 62,874s e o YouTube de 1:03 são a Edição 01 PT v5 original (duração arredondada no YouTube), mantidos como formatos de rede; não são a referência limpa do site.</p>
       <p class="kicker" style="margin-top:22px">Edição de hoje</p>
       <h1 class="manchete">Boa noite. O boato chegou de terno; o fato entra primeiro.</h1>
       <p class="linha-fina">Nove boatos já checados por agências reconhecidas, apresentados como telejornal: manchete do fato, imagem do estúdio, carimbo FALSO no absurdo e a checagem original a um clique.</p>
