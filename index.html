@@ -127,59 +127,53 @@ Fato primeiro. Boato carimbado <b style="background:#c8102e;color:#fff;padding:2
 <div class="alerta"><div class="wrap"><span class="rotulo">URGENTE</span><span>Antes de compartilhar no grupo da família, confira o carimbo: fato primeiro, boato marcado FALSO, fonte ao lado.</span></div></div>
 
 <main class="wrap">
-<!-- 📻 Rádio Jornal Irracional · BizaRRo -->
-<section id="radio" aria-label="Rádio do Jornal Irracional" style="background:linear-gradient(135deg,#0a1128,#101a3a 60%,#1a0f2e);color:#fff;border-radius:16px;padding:18px;margin:0 auto 22px;border:1px solid #ff7a00;box-shadow:0 0 18px rgba(255,122,0,.35)">
- <strong style="font-size:1.25rem">📻 Rádio do Jornal Irracional</strong>
- <p style="margin:8px 0;opacity:.9">Nossa obra de arte do dia, sem autoplay forçado. Você escolhe: ouvir agora ou deixar em silêncio. A versão brasileira é sempre a última da fila.</p>
- <div style="display:flex;flex-wrap:wrap;gap:10px;margin:12px 0">
-  <button id="radio-play" style="background:#ff7a00;color:#111;border:0;border-radius:999px;padding:13px 24px;font-size:1.05rem;font-weight:800;cursor:pointer">▶ Ouvir nossa obra de arte</button>
-  <button id="radio-stop-top" style="background:#fff;color:#111;border:2px solid #ff7a00;border-radius:999px;padding:13px 24px;font-size:1.05rem;font-weight:800;cursor:pointer">⏹ Parar agora</button>
+<!-- Rádio Jornal Irracional · discreta/minimalista · BizaRRo -->
+<section id="radio" aria-label="Rádio do Jornal Irracional" style="background:#fff;color:#222;border:1px solid #e3e3e3;border-radius:10px;padding:12px 14px;margin:0 auto 18px;max-width:760px">
+ <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+  <span aria-hidden="true" style="width:8px;height:8px;border-radius:50%;background:#2e9e62;display:inline-block"></span>
+  <strong style="font-size:.95rem;letter-spacing:.02em">Rádio do Jornal</strong>
+  <span id="radio-now" style="color:#666;font-size:.9rem">Agora: Giro 30 · russo</span>
+  <span style="flex:1"></span>
+  <button id="radio-play" style="background:#222;color:#fff;border:0;border-radius:999px;padding:8px 18px;font-weight:700;cursor:pointer">Ouvir ▶</button>
+  <button id="radio-stop-top" style="background:#fff;color:#222;border:1px solid #bbb;border-radius:999px;padding:8px 16px;cursor:pointer">Parar ■</button>
  </div>
- <p id="radio-status" aria-live="polite" style="margin:6px 0;opacity:.9">Parado. Ordem da rádio: 🇷🇺 russo Suno Locutores → 🇯🇵 japonês Suno (slot aguardando recarga gratuita das 22:43) → 🇧🇷 brasileiro Suno Locutores por último.</p>
- <ol style="margin:10px 0;padding-left:22px;line-height:2">
-  <li><button class="radio-track" data-lang="ru">🇷🇺 Giro Irracional 30 — russo Suno Locutores (0:29 no player)</button> <a href="https://suno.com/song/b06d2c96-1c10-4af0-9649-18542ed8e458" target="_blank" rel="noopener" style="color:#ffd9a8">obra no Suno</a></li>
-  <li><button class="radio-track" data-lang="ja" disabled aria-disabled="true" style="opacity:.55;cursor:not-allowed">🇯🇵 Giro Irracional 30 — japonês Suno: aguardando recarga gratuita 22:43</button></li>
-  <li><button class="radio-track" data-lang="pt">🇧🇷 Giro Irracional 30 — brasileiro Suno Locutores, sempre por último (0:30)</button> <a href="https://suno.com/song/2aaef5b7-1c1f-4c22-a55c-90441de40d6c" target="_blank" rel="noopener" style="color:#ffd9a8">obra no Suno</a></li>
- </ol>
- <details style="margin-top:10px;background:rgba(255,255,255,.08);border-radius:12px;padding:12px">
-  <summary style="cursor:pointer;font-weight:700">Tradução das músicas gringas</summary>
-  <p><strong>🇷🇺 Russo:</strong> Факт на столе, проверяй скорей! Милеи и Лула? ФЕЙК, не верь! Мясо или насекомые? ЛОЖЬ опять! Фальшивое фото? Источник открыть! Скандал в VIP? Пока лишь версия! Человек-паук в Манаусе? Факт, но есть оговорка! Сначала факт, проверяй информацию! ФЕЙК на виду, источник по ссылке! Иррациональные новости!</p>
-  <p><strong>🇯🇵 Japonês:</strong> まず事実を 確かめよう！ミレイとルラ？ それはデマ！肉か昆虫？ それもデマ！ニセ画像だ！ 出典を見よう！VIPの騒動？ まだ噂の段階！マナウスのスパイダーマン？ 事実、ただし注意！事実が先だ！ ちゃんと確認！デマは明示！ 出典はリンク！イラショナル・ニュース！</p>
-  <p><strong>🇧🇷 Tradução:</strong> Fato na mesa, vamos conferir! Milei e Lula? FALSO, não foi assim! Carne ou inseto? FALSO também! Imagem inventada? FALSO, olha a fonte! Camarote da treta? Versão, atenção! Homem-Aranha em Manaus? Fato, com ressalva! Fato primeiro, não cai na confusão! FALSO bem visível, fonte na mão! Jornal Irracional, informação!</p>
+ <p id="radio-status" aria-live="polite" style="margin:8px 0 4px;color:#666;font-size:.88rem">Parado. Sem autoplay — você escolhe ouvir ou silêncio.</p>
+ <p style="margin:4px 0;color:#666;font-size:.88rem">A seguir: japonês <span style="color:#999">(aguardando recarga 22:43)</span> · depois brasileiro, sempre por último.</p>
+ <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;font-size:.88rem">
+  <button class="radio-track" data-lang="ru">🇷🇺 russo</button>
+  <button class="radio-track" data-lang="ja" disabled aria-disabled="true" style="opacity:.45;cursor:not-allowed">🇯🇵 japonês</button>
+  <button class="radio-track" data-lang="pt">🇧🇷 brasileiro · último</button>
+  <a href="https://suno.com/song/b06d2c96-1c10-4af0-9649-18542ed8e458" target="_blank" rel="noopener" style="color:#666;align-self:center">RU no Suno</a>
+  <a href="https://suno.com/song/2aaef5b7-1c1f-4c22-a55c-90441de40d6c" target="_blank" rel="noopener" style="color:#666;align-self:center">PT no Suno</a>
+ </div>
+ <details style="margin-top:8px;color:#555;font-size:.88rem">
+  <summary style="cursor:pointer">Tradução</summary>
+  <p style="margin:6px 0"><strong>RU:</strong> Факт на столе, проверяй скорей! Милеи и Лула? ФЕЙК, не верь! Мясо или насекомые? ЛОЖЬ опять! Фальшивое фото? Источник открыть! Скандал в VIP? Пока лишь версия! Человек-паук в Манаусе? Факт, но есть оговорка! Сначала факт, проверяй информацию! ФЕЙК на виду, источник по ссылке! Иррациональные новости!</p>
+  <p style="margin:6px 0"><strong>JA:</strong> まず事実を 確かめよう！ミレイとルラ？ それはデマ！肉か昆虫？ それもデマ！ニセ画像だ！ 出典を見よう！VIPの騒動？ まだ噂の段階！マナウスのスパイダーマン？ 事実、ただし注意！事実が先だ！ ちゃんと確認！デマは明示！ 出典はリンク！イラショナル・ニュース！</p>
+  <p style="margin:6px 0"><strong>PT:</strong> Fato na mesa, vamos conferir! Milei e Lula? FALSO, não foi assim! Carne ou inseto? FALSO também! Imagem inventada? FALSO, olha a fonte! Camarote da treta? Versão, atenção! Homem-Aranha em Manaus? Fato, com ressalva! Fato primeiro, não cai na confusão! FALSO bem visível, fonte na mão! Jornal Irracional, informação!</p>
  </details>
  <audio id="radio-audio" preload="none"></audio>
- <p style="margin:10px 0 0;opacity:.75;font-size:.85rem">Crédito: BizaRRo · músicas diárias do Jornal · as versões gringas vão às redes com chamada para ouvir e ler a tradução aqui; a brasileira fica na rádio do site, sempre por último.</p>
+ <p style="margin:8px 0 0;color:#999;font-size:.8rem">BizaRRo · gringas nas redes chamando para ouvir e ler a tradução aqui; brasileira só na rádio, por último.</p>
 </section>
-<button id="radio-stop-fixed" aria-label="Parar a música agora" style="position:fixed;right:16px;bottom:16px;z-index:9999;background:#ff7a00;color:#111;border:2px solid #fff;border-radius:999px;padding:14px 22px;font-size:1rem;font-weight:900;cursor:pointer;box-shadow:0 6px 24px rgba(0,0,0,.45)">⏹ Parar música</button>
-<style>.radio-track{background:transparent;color:#fff;border:1px solid #ff7a00;border-radius:999px;padding:8px 16px;cursor:pointer;font-weight:600}.radio-track[aria-pressed="true"]{background:#ff7a00;color:#111}</style>
+<button id="radio-stop-fixed" aria-label="Parar a música agora" style="position:fixed;right:14px;bottom:14px;z-index:9999;background:#fff;color:#222;border:1px solid #bbb;border-radius:999px;padding:8px 14px;font-size:.85rem;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.12)">■ Parar</button>
+<style>.radio-track{background:#fff;color:#333;border:1px solid #ccc;border-radius:999px;padding:5px 12px;cursor:pointer}.radio-track[aria-pressed="true"]{background:#222;color:#fff;border-color:#222}</style>
 <script>
 (function(){
- var audio=document.getElementById('radio-audio'),status=document.getElementById('radio-status');
- var ordem=['ru','pt'] /* ja Suno pendente: slot reservado, entra entre ru e pt quando existir */,nomes={ru:'🇷🇺 russo Suno Locutores',ja:'🇯🇵 japonês Suno (pendente)',pt:'🇧🇷 brasileiro Suno Locutores (último)'};
+ var audio=document.getElementById('radio-audio'),status=document.getElementById('radio-status'),now=document.getElementById('radio-now');
+ var ordem=['ru','pt'],nomes={ru:'Giro 30 · russo',ja:'Giro 30 · japonês',pt:'Giro 30 · brasileiro (último)'};
  var tracks={ru:'giro-irracional-30-ru.mp3.js',ja:'giro-irracional-30-ja.mp3.js',pt:'giro-irracional-30-pt.mp3.js'};
- var atual=null,tocando=false;
- audio.volume=0.5;audio.loop=false;
+ var atual=null,tocando=false;audio.volume=0.5;audio.loop=false;
  function marcar(){document.querySelectorAll('.radio-track').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===atual?'true':'false');});}
- function parar(msg){tocando=false;audio.pause();audio.currentTime=0;atual=null;marcar();status.textContent=msg||'⏹ Parado na hora. Silêncio garantido.';}
- function tocar(lang){
-   atual=lang;tocando=true;marcar();status.textContent='Carregando '+nomes[lang]+'…';
-   fetch(tracks[lang]).then(function(r){return r.text();}).then(function(t){
-     if(!tocando||atual!==lang)return;
-     audio.src=t.trim();audio.currentTime=0;
-     return audio.play();
-   }).then(function(){if(tocando)status.textContent='▶ Tocando '+nomes[lang]+' · ⏹ Parar música sempre visível no canto.';})
-   .catch(function(){status.textContent='Toque em ▶ Ouvir nossa obra de arte para começar.';});
- }
+ function parar(msg){tocando=false;audio.pause();audio.currentTime=0;atual=null;marcar();now.textContent='Agora: Giro 30 · russo';status.textContent=msg||'Parado.';}
+ function tocar(lang){atual=lang;tocando=true;marcar();now.textContent='Agora: '+nomes[lang];status.textContent='Carregando…';
+  fetch(tracks[lang]).then(function(r){return r.text();}).then(function(t){if(!tocando||atual!==lang)return;audio.src=t.trim();audio.currentTime=0;return audio.play();})
+  .then(function(){if(tocando)status.textContent='Tocando · a seguir: '+(lang==='ru'?'japonês (pendente) · brasileiro por último':'fim da fila');})
+  .catch(function(){status.textContent='Toque em Ouvir para começar.';});}
  document.getElementById('radio-play').addEventListener('click',function(){tocar('ru');});
  document.getElementById('radio-stop-top').addEventListener('click',function(){parar();});
  document.getElementById('radio-stop-fixed').addEventListener('click',function(){parar();});
- document.querySelectorAll('.radio-track').forEach(function(b){b.addEventListener('click',function(){tocar(b.dataset.lang);});});
- audio.addEventListener('ended',function(){
-   if(!tocando)return;
-   var i=ordem.indexOf(atual);
-   if(i>=0&&i<ordem.length-1){tocar(ordem[i+1]);}
-   else{parar('Fim da rádio de hoje. A brasileira fechou, como sempre.');}
- });
+ document.querySelectorAll('.radio-track').forEach(function(b){b.addEventListener('click',function(){if(!b.disabled)tocar(b.dataset.lang);});});
+ audio.addEventListener('ended',function(){if(!tocando)return;var i=ordem.indexOf(atual);if(i>=0&&i<ordem.length-1)tocar(ordem[i+1]);else parar('Fim. A brasileira fechou.');});
 })();
 </script>
 
