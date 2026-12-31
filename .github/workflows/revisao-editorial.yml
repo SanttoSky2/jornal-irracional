@@ -1,0 +1,23 @@
+name: Triagem editorial (revisão humana obrigatória)
+on:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 11 * * *' # 08h em Brasília (UTC-3)
+permissions:
+  contents: read
+jobs:
+  triagem:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Ler repositório
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Testar a triagem
+        run: python3 -m unittest discover -s tests -v
+      - name: Verificar páginas públicas e registrar resumo
+        run: |
+          set -o pipefail
+          python3 scripts/revisao.py | tee -a "$GITHUB_STEP_SUMMARY"
